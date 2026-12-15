@@ -74,3 +74,4 @@ Yes. Right-click a clip, choose Export LUT, and pick .cube at 17, 33, or 65 grid
 Speedgrade Cc is a product name of its publisher. Windows is a trademark of Microsoft Corporation. LUT formats referenced (.cube, .3dl, .look) are file format names used for compatibility; no endorsement by their originators is implied.
 
 <!-- m:a2db34df9d -->
+
